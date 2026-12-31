@@ -1,6 +1,6 @@
 {
   "name": "hyoo_slides",
-  "version": "0.0.20261230145702",
+  "version": "0.0.20261231150945",
   "exports": {
     "node": {
       "import": "./node.mjs",
